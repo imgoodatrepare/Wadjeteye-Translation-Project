@@ -1,0 +1,12 @@
+*.exe
+*.zip
+*.tar.gz
+*.apk
+*.dta
+*.crm
+*.tra
+*.ttf
+*.dll
+*.dat
+*.dmp
+agssave.*
