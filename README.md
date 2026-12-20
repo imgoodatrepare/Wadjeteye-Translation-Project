@@ -18,9 +18,9 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [legacy/readme.txt](legacy/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Blackwell_Legacy_KR_Setup.exe`: `a44932d020e3fa404d47049ffe6d028cec439ae581bb08e0aecabcdd2cb0c776`
-- `Blackwell_Legacy_PC_Korean_Patch.zip`: `84c8143f1b20a6c3d37c793c3599c9e15817dceb274eacb3c82ab46b8d21457e`
-- `Blackwell_Legacy_SteamDeck_KR_Patch.tar.gz`: `509616385661ddf94ddbd60ad97c072be4a1cf5721ec5a7bc875bed5d7a87cff`
+- `Blackwell_Legacy_KR_Setup.exe`: `c5a7eb0d324fe70b84a265d058f2f980cf105a88f52b96b6e575ee2d67f07449`
+- `Blackwell_Legacy_PC_Korean_Patch.zip`: `064f727141252ab7c0acd1f180b4ff49451639986e75cb19eff1c88a3207d6c3`
+- `Blackwell_Legacy_SteamDeck_KR_Patch.tar.gz`: `037919a513ba2e2ec3c41568a3e67db014e0a70bf12168ca85aecc66ee6d8abd`
 
 ---
 
@@ -37,8 +37,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [unbound/readme.txt](unbound/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Blackwell_Unbound_KR_Setup.exe`: `e79a7b150ce89b518bc9b5647a95ded6248b7ff0a9f8cebdf7c3447211934286`
-- `Blackwell_Unbound_PC_Korean_Patch.zip`: `54b381260dc3070d6a9d9ba548f37fbf5f3bae96d12446cc1ae0f24b66d8731b`
+- `Blackwell_Unbound_KR_Setup.exe`: `c89aa80625f0d831fb5ff1c36ed38e8afefd7773b24f54c81b3e951a68a0690d`
+- `Blackwell_Unbound_PC_Korean_Patch.zip`: `bd3e96382fc999026fe4a07520c7968d4d169d8445e16d34a3f103f7081deaa5`
 
 ---
 

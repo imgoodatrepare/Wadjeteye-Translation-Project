@@ -18,7 +18,12 @@
   ■ GOG 및 기타 독립 실행 버전 적용법:
     1. 게임이 설치된 폴더를 엽니다.
     2. 본 압축 파일(ZIP)의 모든 파일을 해당 게임 폴더에 덮어씌웁니다.
-    3. 'Unbound.exe'를 실행하여 게임을 즐기시면 됩니다.
+    3. [중요] ZIP 안의 'gog_patch\agsteam-unified_orig.dll' 파일을 복사하여
+       게임 폴더의 'agsteam-unified_orig.dll'에 덮어쓰기(교체)합니다.
+       (스팀판 원본 DLL은 steam_api.dll에 의존하므로 GOG 폴더에서는 교체 필수)
+       ※ 원클릭 설치기('Blackwell_Unbound_KR_Setup.exe')를 사용하시면
+          GOG 환경을 자동 감지해 위 스텁 파일이 자동으로 배치됩니다.
+    4. 'Unbound.exe'를 실행하여 게임을 즐기시면 됩니다.
 
 
 【 2. 글꼴(폰트) 및 시스템 특징 】
