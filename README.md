@@ -62,7 +62,26 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 
 ---
 
-## 4. 《테크노바빌론 (Technobabylon)》 한국어 패치 v1.0
+## 4. 《블랙웰 디셉션 (The Blackwell Deception)》 한국어 패치 v0.9 (미완성 / 베타)
+> **※ 주의**: 본 버전(`v0.9`)은 1차 전수 QA와 프롤로그 검수를 거친 **미완성(Work in Progress) 테스트판**입니다. 중·후반부 인게임 플레이 검수가 아직 완료되지 않았으며, 일부 어색한 문장이나 레이아웃 이슈가 남아 있을 수 있습니다.
+
+- **릴리즈 링크**: [deception-v0.9](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/deception-v0.9) *(Pre-release)*
+- **배포 파일**:
+  - **수동 설치용**: `Blackwell_Deception_PC_Korean_Patch_v0.9.zip` (약 59.9 MB)
+- **주요 특징**:
+  - 본편 대사 · UI · 이메일 · 수첩 설명 · 개발자 코멘터리 한국어화 (7,496키 반영)
+  - 방 핫스팟(145종) · 오브젝트(38종) · 인벤토리 · 캐릭터 호버 툴팁 추출 및 번역
+  - 원본 끝 공백 불일치로 미번역 출력되던 137개 대사 키 복원
+  - 수첩(`Note Collector`) 단서 조합(`CompareNotes`) 정상 작동 처리 (조합 호환용 노트 제목 키 24종 영문 원형 유지)
+  - 도스명조 기반 가독성 폰트 패치 (자동 외곽선 `-2`, 툴팁 `Font 3` `11px`, Oogle 검색창 `Font 9` `12px`) 및 포스트잇 스프라이트(`Sprite 220`) 한국어화
+- **자세한 안내 및 주의사항**: [deception/readme.txt](deception/readme.txt)
+
+#### 파일 무결성 (SHA-256)
+- `Blackwell_Deception_PC_Korean_Patch_v0.9.zip`: `aa576a7cbf0b7b32120624443a2a9f42df3f973e4ad15ee178267de2f90251b5`
+
+---
+
+## 5. 《테크노바빌론 (Technobabylon)》 한국어 패치 v1.0
 - **릴리즈 링크**: [technobabylon-v1.0](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/technobabylon-v1.0)
 - **배포 파일**:
   - **권장 (원클릭 설치기)**: `Technobabylon_KR_Setup.exe` (약 4.3 MB)
@@ -82,7 +101,7 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 
 ---
 
-## 5. 《언어바우드 (Unavowed)》 한국어 패치 v1.0
+## 6. 《언어바우드 (Unavowed)》 한국어 패치 v1.0
 - **릴리즈 링크**: [unavowed-v1.0](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/unavowed-v1.0)
 - **배포 파일**:
   - **권장 (원클릭 설치기)**: `Unavowed_KR_Setup.exe` (약 6.7 MB)
