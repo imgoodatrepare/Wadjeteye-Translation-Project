@@ -10,3 +10,6 @@
 *.dat
 *.dmp
 agssave.*
+*.cs
+*.cpp
+patch_*.py
