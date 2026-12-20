@@ -57,8 +57,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [convergence/readme.txt](convergence/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Blackwell_Convergence_KR_Setup.exe`: `3b015aa8851c822feed849035022851716d6bbc5889ade088aa7b021349e56e3`
-- `Blackwell_Convergence_PC_Korean_Patch.zip`: `f1f5f6133f45c69ea93070e9dd8e7d32cd3bb1074b0ac196ea707da2a62f81b6`
+- `Blackwell_Convergence_KR_Setup.exe`: `9161104ea963e44b2c068a6ed92e467b5c8dc59a4fec0b6f1bba24d15092f925`
+- `Blackwell_Convergence_PC_Korean_Patch.zip`: `5dffe50c5233eaaaf99581590faaf2629f49156cc390670fd077623ce2df8768`
 
 ---
 

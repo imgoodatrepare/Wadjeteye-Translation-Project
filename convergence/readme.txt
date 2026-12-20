@@ -19,8 +19,12 @@
     5. 스팀에서 [플레이] 버튼을 누르거나 'Convergence.exe'를 실행합니다.
 
   ■ GOG 및 기타 독립 실행 버전 적용법:
-    1. 게임이 설치된 폴더를 엽니다.
-    2. 본 압축 파일(ZIP)의 모든 파일을 해당 게임 폴더에 덮어씌웁니다.
+    1. 가장 간편하고 안전한 방법은 자동 설치기('Blackwell_Convergence_KR_Setup.exe')를
+       사용하는 것입니다. (Non-Steam 환경을 자동 감지해 호환 DLL을 설치합니다.)
+    2. 수동 ZIP으로 덮어쓰신 경우에는 압축 파일 내 'gog_patch\agsteam-unified_orig.dll'
+       파일을 게임 폴더의 'agsteam-unified_orig.dll'에 덮어써 주세요.
+       (스팀판용 'agsteam-unified_orig.dll'은 'steam_api.dll'을 필요로 하므로
+        GOG 폴더에서 실행 시 Achievements.asc 임포트 오류가 발생합니다.)
     3. 'Convergence.exe'를 실행하여 게임을 즐기시면 됩니다.
     * 참고: 기존 그래픽/창모드 설정이 변경된 경우 폴더 내 'winsetup.exe'를
       실행하여 해상도, 창모드, 그래픽 드라이버를 원하는 대로 다시 설정해 주세요.
