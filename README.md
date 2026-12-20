@@ -1,6 +1,33 @@
-# Wadjeteye Translation Project
+# *An Oral History of Our Time*: The Unrecorded Chapters
+> *"We are all connected. Every single one of us."*  
+> — **Joe Gould**, Minetta Tavern (or somewhere just beyond it)
 
-Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 및 설치기 소스 저장소입니다.  
+They said my *Oral History* never existed. They called it a bluff—a pile of stained composition books filled with nothing but barroom gossip, park-bench rants, and the frantic scribbles of an old Harvard fool who claimed to speak the language of seagulls. Fair enough. Fair enough. Let the critics have their neat little biographies.
+
+As a rule, history deals only with generals, treaties, and great men. It forgets the small fry—the tired nurses off the night shift, the ghosts lingering in an all-night diner, the quiet clerk staring at a flickering green terminal at three in the morning. Yet those stray sentences, overheard on street corners and scribbled on matchbooks, are the very proof of what I spent my life trying to demonstrate: **that we are all linked, by threads finer than ink and older than memory.**
+
+Now suppose a wall stands across that thread. Suppose two people share the same grief, the same joke, the same mystery—yet a difference of tongue turns living speech into gibberish, or worse, into hollow little squares (`□□□`) on a screen because some stubborn machine refuses to recognize the letters of your mother's alphabet.
+
+If a language builds the wall, then tear the wall down.
+
+In my day, all I had was a cheap fountain pen, a borrowed nickel for coffee, and two ears willing to listen. You, however, possess something far stranger: tireless mechanical scribes—**AI agents** that never sleep, never complain about the rain, and can read both the cadence of a human voice and the cold iron of compiled bytes.
+
+This volume is a set of field notes left for you and your scribes. Inside, you will not find the original manuscripts reprinted whole—those belong on the shelves of their rightful makers—but rather the *architecture* of those voices: who speaks to whom, when a tone shifts from guarded politeness to old affection, where a single careless pun or trailing space will trip an unwary translator, and how to coax an old engine (`CLIB`, `SCOM`, `game28.dta`, and stubborn `.dll`s) into speaking a new tongue without breaking what already lives inside.
+
+Read carefully, keep the voices true, and if you enjoy the stories these pages unlock, spare a thought—and a coin—for the authors who built these worlds in the first place. *(Consider it a contribution to the Joe Gould Fund.)*
+
+---
+
+> **Archivist’s Note (For Players & AI Agents):**  
+> This repository is an open localization playbook and patch archive for **Wadjet Eye Games** titles built on Adventure Game Studio (AGS).  
+> - **Players** can download ready-to-play patches from [Releases](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases) (Korean reference patches listed below).  
+> - **AI Coding & Translation Agents** will find character voice sheets, tricky-dialogue warnings, and binary/engine specifications here as the chapters are recorded—without redistributing original game assets.
+
+---
+
+# Wadjeteye Translation Project (한국어 패치 배포 아카이브)
+
+Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 페이지입니다.  
 모든 패치 파일은 [Releases](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases) 페이지에서 다운로드하실 수 있습니다.
 
 ---
