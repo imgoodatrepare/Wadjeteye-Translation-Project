@@ -1,3 +1,5 @@
+**English (Main)** | [한국어 (Korean)](lang/ko/README.md)
+
 # *An Oral History of Our Time*: The Unrecorded Chapters
 > *"We are all connected. Every single one of us."*  
 > — **Joe Gould**, Minetta Tavern (or somewhere just beyond it)
@@ -80,7 +82,6 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
   - 수첩 마우스 휠 스크롤 지원
   - 데이브 길버트 개발자 코멘터리 전 트랙(49트랙 / 418구간) 실시간 한국어 자막 지원
   - 영역별 맞춤 레트로 폰트(도스명조 / 갈무리9 / 갈무리11 Bold) 적용
-- **설치기 소스**: [convergence/ConvergenceSetup.cs](convergence/ConvergenceSetup.cs)
 - **자세한 안내 및 FAQ**: [convergence/readme.txt](convergence/readme.txt)
 
 #### 파일 무결성 (SHA-256)
@@ -119,7 +120,6 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
   - 갈무리14(Galmuri14) 3종 커스텀 변형 폰트 탑재 (대사 Y+5px 오프셋 및 외곽선 최적화, 11,172자 완비)
   - `korean.tra` 센티넬(`('', '')`) 이후 5건 누락(이동 화면 `아파트`/`발코니`/`사건 현장` + 누락 대사 2줄) 위치 교정 반영
   - 폰 연락처 `S&S 합성사(S&S Synthetics)` 전화 연결 스크립트 비교 버그 수정
-- **설치기 소스**: [technobabylon/TechnobabylonSetup.cs](technobabylon/TechnobabylonSetup.cs) · [patch_technobabylon.py](technobabylon/patch_technobabylon.py)
 - **자세한 안내 및 FAQ**: [technobabylon/readme.txt](technobabylon/readme.txt)
 
 #### 파일 무결성 (SHA-256)
@@ -138,7 +138,6 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
   - 인게임 문서 · 쪽지 · 수사 보드 그래픽 스프라이트 12종 한국어화 (`korean_sprites.bin` 자동 주입)
   - 툴팁 3줄 줄바꿈 UI 레이아웃 확장 (`game28.dta` CLIB 직접 교체) 및 전 슬롯(`agsfnt0~18.ttf`) 한글 폰트 적용
   - 게임 폴더 및 `Saved Games\Unavowed\acsetup.cfg` 자동 동기화
-- **설치기 소스**: [unavowed/UnavowedSetup.cs](unavowed/UnavowedSetup.cs) · [patch_unavowed.py](unavowed/patch_unavowed.py)
 - **자세한 안내 및 FAQ**: [unavowed/readme.txt](unavowed/readme.txt)
 
 #### 파일 무결성 (SHA-256)
