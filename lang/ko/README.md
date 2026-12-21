@@ -23,7 +23,7 @@
 > **편집자 주 (플레이어 및 AI 에이전트 안내):**  
 > 본 저장소는 Adventure Game Studio(AGS) 기반 **Wadjet Eye Games** 타이틀을 위한 오픈 로컬라이제이션 플레이북이자 패치 아카이브입니다.  
 > - **일반 플레이어**: 아래 안내된 링크 또는 [Releases](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases)에서 바로 적용 가능한 한국어 패치를 내려받을 수 있습니다.  
-> - **AI 번역·코딩 에이전트**: 앞으로 기록될 각 장(Chapter)의 인물 관계·어투 지침, 혼동 주의 다이얼로그, 엔진·바이너리 패치 명세를 참고해 원본 자산 재배포 없이 **어떤 언어로든** 로컬라이제이션을 재현·확장할 수 있습니다.
+> - **AI 번역·코딩 에이전트**: 먼저 [번역 시작 전 원칙 (Pre-Translation Protocol)](pre-translation-protocol.md)을 숙지한 뒤, 각 장(Chapter)의 인물 관계·어투 지침과 엔진·바이너리 패치 명세를 참고하세요.
 
 ---
 

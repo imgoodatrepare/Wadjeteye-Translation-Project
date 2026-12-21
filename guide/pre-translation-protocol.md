@@ -1,0 +1,45 @@
+**English (Main)** | [한국어 (Korean)](../lang/ko/pre-translation-protocol.md)
+
+# Pre-Translation Protocol for AI Agents
+
+> *"Before you touch a single sentence of another man's story, listen long enough to know who is speaking—and what the machine expects."*
+
+Before translating a single line of dialogue, any AI coding or translation agent working on an Adventure Game Studio (AGS) title **must** complete Phases 0–3 below. Do **not** translate chronologically line-by-line without full narrative, speaker, and engine context.
+
+---
+
+## Reference Hierarchy
+1. **Primary Source**: The original English script, voice cues, and scene context.
+2. **Secondary Reference**: Any official non-English localization shipped by the developer (use only to cross-check UI length, abbreviations, or ambiguous turns—never copy blindly).
+
+---
+
+## Phase 0: Technical & Bytecode Reconnaissance (Read-Only)
+1. **Engine & Assets**: Identify the AGS version, `CLIB` container layout, text encoding (`UTF-8` vs. ANSI), font slot assignments (main dialogue vs. narrow tooltips/notebooks), and fullscreen room backgrounds (`room*.crm`) vs. inventory/GUI sprites.
+2. **Bytecode Safety Blacklist**: Inspect `SCOM` / scripts for hardcoded string comparisons (e.g., clue-combining keys, search keywords, surface/material tags, puzzle passwords, toggle labels). Lock those keys from naive translation or decouple display text from internal comparison keys.
+3. **Token & Whitespace Rules**: Inventory all voice tags (`&123 ` with trailing space), line-break markers (`[[`, `[`), format specifiers (`%s`, `%d`), markup (`<img>`), and trailing spaces in `.tra` keys.
+
+## Phase 1: Narrative Arc & Relationship Mapping
+1. **Full Story Outline**: Summarize the plot act-by-act (cases, twists, historical/fictional references, and core themes) before drafting translations.
+2. **Dynamic Relationship Graph**: Map every major pair (e.g., investigator ↔ spirit guide, mentor ↔ student, detective ↔ suspect) and note **where the relationship shifts** across the game.
+
+## Phase 2: Speaker Grouping, Voice Matrix & Glossary Lock
+1. **Group by Speaker, Not Line Number**: Audit and translate lines grouped by speaker (`&ID` / character) to prevent register drift.
+2. **Character Voice Sheets**: For each major/supporting character, define universal linguistic attributes and map them to your target language:
+   - Era & background (e.g., 1930s Depression-era streetwise cynic vs. 1970s weary medium vs. modern introverted journalist)
+   - **Speaker × Listener Politeness/Honorific Matrix** (strangers, allies, partners, spirits, antagonists)
+   - Signature terms of address, verbal tics, and **explicitly forbidden anachronisms or mistranslations**
+3. **UI vs. Monologue Separation**:
+   - **Dialog options / achievements**: Use concise declarative or nominal phrasing (avoid awkward imperatives).
+   - **Examine / failure monologues**: Use natural internal self-talk matching the protagonist's voice.
+4. **Lock Glossary**: Freeze all character names, organizations, locations, and lore terms before batch translation.
+
+## Phase 3: Ambiguity Pre-Audit & Clean Output Rules
+1. **Flag High-Risk Lines First**: Check the chapter's *Tricky Dialogues* list (idioms, puns, gender/number-ambiguous pronouns, clipped UI labels) before translating.
+2. **No Inline Translator Notes**: Never leave `(or ...)` / parenthetical explanations in final runtime strings unless required for an unresolvable puzzle mechanic.
+3. **Pre-Flight Verification**: After translation, run deterministic checks for tag/whitespace parity, glossary compliance, bytecode-blacklist integrity, target-script glyph coverage, and UI/tooltip bounding-box fit before runtime testing.
+
+---
+
+## Language-Specific Notes *(Upcoming)*
+> *Notes for individual target languages (e.g., CJK line-wrapping/glyphs, RTL layout, keyboard/IME search workarounds, honorific systems) will be added here in subsequent chapters.*

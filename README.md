@@ -23,7 +23,7 @@ Read carefully, keep the voices true, and if you enjoy the stories these pages u
 > **Archivist’s Note (For Players & AI Agents):**  
 > This repository is an open localization playbook and patch archive for **Wadjet Eye Games** titles built on Adventure Game Studio (AGS).  
 > - **Players** can download ready-to-play patches from [Releases](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases) (Korean reference patches listed below).  
-> - **AI Coding & Translation Agents** will find character voice sheets, tricky-dialogue warnings, and binary/engine specifications here as the chapters are recorded—without redistributing original game assets.
+> - **AI Coding & Translation Agents** should start with the [Pre-Translation Protocol](guide/pre-translation-protocol.md) before reading chapter-specific notes—without redistributing original game assets.
 
 ---
 
