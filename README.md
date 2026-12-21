@@ -110,10 +110,12 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 ---
 
 ## 5. 《테크노바빌론 (Technobabylon)》 한국어 패치 v1.0
+> **※ 주의 (GOG 버전 안내)**: 본 패치는 Steam 버전을 기준으로 테스트 및 검증되었습니다. **GOG 버전에서는 실행 환경 및 빌드 차이로 인해 초반 진행 중 스크립트 오류(`Scrollers.asc` 등)가 발생할 수 있습니다.**
+
 - **릴리즈 링크**: [technobabylon-v1.0](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/technobabylon-v1.0)
 - **배포 파일**:
-  - **권장 (원클릭 설치기)**: `Technobabylon_KR_Setup.exe` (약 4.3 MB)
-  - **수동 설치 / Steam Deck용**: `Technobabylon_PC_Korean_Patch.zip` (약 9.6 MB)
+  - **권장 (원클릭 설치기)**: `Technobabylon_KR_Setup.exe` (약 4.6 MB)
+  - **수동 설치 / Steam Deck용**: `Technobabylon_PC_Korean_Patch.zip` (약 9.2 MB)
 - **주요 특징**:
   - 본편 전 대사 · UI · 터미널/TRANCE · 개발자 코멘터리 전 트랙(네이티브 `.tra` 12,739건) 완역
   - `TTAdd`/`FlashMessage` UTF-8 멀티바이트 타자기 루프 패치 (터미널·TRANCE 한글 깨짐 방지)
@@ -123,8 +125,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [technobabylon/readme.txt](technobabylon/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Technobabylon_KR_Setup.exe`: `3573f5c9ac41ea4ab439cb6b1c4503272f8b892ddac63bb450772a8448d3a705`
-- `Technobabylon_PC_Korean_Patch.zip`: `276c3e9d51d1d09df52c866bf1ac344d3b385e59fb6f1761c977cd8024f661d6`
+- `Technobabylon_KR_Setup.exe`: `cc363657c4744a3c9ce141ab9d4bcdce6a64f6032d9fa281601b78fc9228d282`
+- `Technobabylon_PC_Korean_Patch.zip`: `d389dda4b94b9b19603d5a25840c9ebb594e98f96ae8837fefff4c73dd716659`
 
 ---
 
