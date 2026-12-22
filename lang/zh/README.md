@@ -1,5 +1,12 @@
 [English (Main)](../../README.md) | [한국어 (Korean)](../ko/README.md) | [日本語 (Japanese)](../ja/README.md) | **中文 (Chinese)**
 
+> [!CAUTION]
+> **非官方粉丝自制补丁 — 无官方技术支持**
+>
+> - 本项目为 **100% 非官方、非商业性质的粉丝自制本地化项目**，与 **Wadjet Eye Games** 及其开发团队没有任何关联、授权或官方支持关系，部分工作由个人借助 **AI 工具辅助** 完成。
+> - 如在安装补丁后遇到崩溃、BUG、存档问题，或**因未来游戏官方更新导致补丁失效**，**请绝对不要向 Wadjet Eye Games（包括 Steam 论坛、官方邮箱、Discord 或客服渠道）寻求支持或反馈**。所有补丁相关问题请仅在本仓库的 [Issues](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/issues) 页面提交。
+> - 本补丁与游戏官方内置的人工翻译无任何关联，原作开发商不承担任何维护或售后支持责任。
+
 # 《我们时代的口述史》：未被记录的篇章
 > *“我们彼此相连。每一个人，无一例外。”*  
 > —— **乔·古尔德**，于米内塔酒馆（或在其彼岸某处）

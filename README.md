@@ -1,5 +1,12 @@
 **English (Main)** | [한국어 (Korean)](lang/ko/README.md) | [日本語 (Japanese)](lang/ja/README.md) | [中文 (Chinese)](lang/zh/README.md)
 
+> [!CAUTION]
+> **UNOFFICIAL FAN-MADE PATCH — NO OFFICIAL SUPPORT**
+>
+> - This is a **strictly unofficial, non-commercial, AI-assisted fan translation project**. It is **not** affiliated with, endorsed by, or maintained by **Wadjet Eye Games** or any of its developers.
+> - **DO NOT contact Wadjet Eye Games** (via Steam forums, email, Discord, or support channels) for any bugs, crashes, save issues, or incompatibilities caused by these patches—even if an official game update breaks the patch in the future. Please report patch-related issues **only** in this repository's [Issues](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/issues) tab.
+> - These patches are provided as-is without warranty and are completely separate from the official human-made translations included with Wadjet Eye Games titles.
+
 # *An Oral History of Our Time*: The Unrecorded Chapters
 > *"We are all connected. Every single one of us."*  
 > — **Joe Gould**, Minetta Tavern (or somewhere just beyond it)
