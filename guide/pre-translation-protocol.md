@@ -1,4 +1,4 @@
-**English (Main)** | [한국어 (Korean)](../lang/ko/pre-translation-protocol.md)
+**English (Main)** | [한국어 (Korean)](../lang/ko/pre-translation-protocol.md) | [日本語 (Japanese)](../lang/ja/pre-translation-protocol.md) | [中文 (Chinese)](../lang/zh/pre-translation-protocol.md)
 
 # Pre-Translation Protocol for AI Agents
 

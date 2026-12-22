@@ -1,4 +1,4 @@
-**English (Main)** | [한국어 (Korean)](lang/ko/README.md)
+**English (Main)** | [한국어 (Korean)](lang/ko/README.md) | [日本語 (Japanese)](lang/ja/README.md) | [中文 (Chinese)](lang/zh/README.md)
 
 # *An Oral History of Our Time*: The Unrecorded Chapters
 > *"We are all connected. Every single one of us."*  
@@ -145,6 +145,15 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 #### 파일 무결성 (SHA-256)
 - `Unavowed_KR_Setup.exe`: `10f4526a4b7f8cf0e729c3c282bda345d276d46b0bdc60793a6054d24f279e28`
 - `Unavowed_PC_Korean_Patch.zip`: `6c55109e27e219f68b5e8a36a486aa48ce78e4627d5076b40e1caea43f20431c`
+
+---
+
+## 7. 《Unavowed（アナヴァウド）》 일본어 테스트 패치 (초반부 / Pre-release)
+- **릴리즈 링크**: [unavowed_japanese](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/unavowed_japanese) *(Pre-release)*
+- **배포 파일**: `Unavowed_PC_Japanese_Test_Patch.zip` (약 71.9 MB)
+- **주요 특징**: 초반부(오프닝 ~ 본부 도착 직후) 일본어 렌더링·가독성 테스트(371행 일본어화, MS PGothic 폰트)
+- **자세한 안내**: [unavowed_japanese/readme.txt](unavowed_japanese/readme.txt)
+- **SHA-256**: `7d879f7f9552696b4dcd6cbcf35b5099b7e91199981af88c27b175178776485b`
 
 ---
 

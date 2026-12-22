@@ -1,4 +1,4 @@
-[English (Main)](../../guide/pre-translation-protocol.md) | **한국어**
+[English (Main)](../../guide/pre-translation-protocol.md) | **한국어** | [日本語 (Japanese)](../ja/pre-translation-protocol.md) | [中文 (Chinese)](../zh/pre-translation-protocol.md)
 
 # AI 에이전트 번역 시작 전 원칙 (Pre-Translation Protocol)
 
