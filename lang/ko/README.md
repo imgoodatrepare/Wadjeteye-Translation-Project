@@ -148,7 +148,7 @@
 - **릴리즈 링크**: [unavowed_japanese](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/unavowed_japanese) *(Pre-release)*
 - **배포 파일**: `Unavowed_PC_Japanese_Test_Patch.zip` (약 71.9 MB)
 - **주요 특징**: 초반부(오프닝 ~ 본부 도착 직후) 일본어 렌더링·가독성 테스트(371행 일본어화, MS PGothic 폰트)
-- **자세한 안내**: [unavowed_japanese/readme.txt](../../unavowed_japanese/readme.txt)
+- **자세한 안내**: [unavowed_japanese/readme.txt](../../unavowed_japanese/readme.txt) · [일본어 번역 가이드 (JA)](../../unavowed_japanese/TRANSLATION_GUIDE_JA.md) · [일본어 가이드 한국어 해설판 (KO)](../../unavowed_japanese/TRANSLATION_GUIDE_KO.md)
 - **SHA-256**: `7d879f7f9552696b4dcd6cbcf35b5099b7e91199981af88c27b175178776485b`
 
 ---

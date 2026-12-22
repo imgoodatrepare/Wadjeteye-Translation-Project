@@ -32,7 +32,7 @@
 ### 《Unavowed（アナヴァウド）》 日本語テストパッチ（序盤） *(Pre-release)*
 - **リリースリンク**: [unavowed_japanese](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/unavowed_japanese)
 - **配布ファイル**: `Unavowed_PC_Japanese_Test_Patch.zip` (`75,390,378` bytes / SHA-256: `7d879f7f9552696b4dcd6cbcf35b5099b7e91199981af88c27b175178776485b`)
-- **内容**: 序盤（オープニング〜本部到着直後）の日本語化テスト（371行、MS PGothic系フォント、`acsetup.cfg` `translation=japanese`、3行ツールチップ対応 `game28.dta` 同梱）。詳細は [unavowed_japanese/readme.txt](../../unavowed_japanese/readme.txt) をご参照ください。
+- **内容**: 序盤（オープニング〜本部到着直後）の日本語化テスト（371行、MS PGothic系フォント、`acsetup.cfg` `translation=japanese`、3行ツールチップ対応 `game28.dta` 同梱）。詳細は [unavowed_japanese/readme.txt](../../unavowed_japanese/readme.txt) および [日本語翻訳ガイド](../../unavowed_japanese/TRANSLATION_GUIDE_JA.md)（[한국어 해설판](../../unavowed_japanese/TRANSLATION_GUIDE_KO.md)）をご参照ください。
 
 ### 韓国語リファレンスパッチ一覧
 - [韓国語アーカイブページ（한국어）](../ko/README.md) にて 6タイトル（*Blackwell Legacy / Unbound / Convergence / Deception / Technobabylon / Unavowed*）を公開中です。
