@@ -42,5 +42,5 @@
 ---
 
 ## 参考补丁与语言页面
-- **中文目录**：目前处于总则与指南建档阶段，各游戏章节与中文技术细则将陆续记录。
+- **中文目录**：目前处于《Unavowed》中文试玩版指南建档阶段，详情请参阅 [中文翻译指南](../../unavowed_chinese/TRANSLATION_GUIDE_ZH.md)（[한국어 번역본](../../unavowed_chinese/TRANSLATION_GUIDE_KO.md) / [Agent Spec (EN)](../../unavowed_chinese/AGENT_SPEC_EN.md)）。
 - **已发布补丁**：韩国语参考补丁（6 部作品）与日语《Unavowed》序章测试补丁可在 [Releases](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases) 查看；亦可在 [한국어](../ko/README.md) / [日本語](../ja/README.md) 页面浏览详情。
