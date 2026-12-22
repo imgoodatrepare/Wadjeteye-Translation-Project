@@ -125,7 +125,7 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [technobabylon/readme.txt](technobabylon/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Technobabylon_KR_Setup.exe`: `cc363657c4744a3c9ce141ab9d4bcdce6a64f6032d9fa281601b78fc9228d282`
+- `Technobabylon_KR_Setup.exe`: `3813b6ded5a2d3dff343bd011251f2ac641ac75bd8be6f3c0d6577c85bda8366`
 - `Technobabylon_PC_Korean_Patch.zip`: `d389dda4b94b9b19603d5a25840c9ebb594e98f96ae8837fefff4c73dd716659`
 
 ---
@@ -143,8 +143,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [unavowed/readme.txt](unavowed/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Unavowed_KR_Setup.exe`: `414397675d8d8597459bca9037b21d277e16b925b32e6069141be1aeb04bd435`
-- `Unavowed_PC_Korean_Patch.zip`: `a00df9e52306ad04d128f6e3db99f11c11ff68e91907e90a93bb9c911aa5fa74`
+- `Unavowed_KR_Setup.exe`: `10f4526a4b7f8cf0e729c3c282bda345d276d46b0bdc60793a6054d24f279e28`
+- `Unavowed_PC_Korean_Patch.zip`: `6c55109e27e219f68b5e8a36a486aa48ce78e4627d5076b40e1caea43f20431c`
 
 ---
 
