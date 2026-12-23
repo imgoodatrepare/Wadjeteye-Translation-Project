@@ -14,6 +14,24 @@ Before translating a single line of dialogue, any AI coding or translation agent
 
 ---
 
+## Core Principle: AI Is a Tool, Not a Translator
+> [!IMPORTANT]
+> **Mandatory Human Review & Error Baseline**
+>
+> - **AI is an assistive tool, not a human translator.** Both AI agents and human translators working from this repository must treat **technical defects and translation errors as the baseline expectation**, no matter how thorough the pre-processing, glossaries, or automated checks are.
+> - Automated pipelines routinely miss subtle subtext, speaker/listener shifts, multi-line pacing, engine quirks, or edge-case formatting bugs.
+> - **Human translator review and in-game QA are mandatory.** An AI agent must never present raw or script-checked output as final, complete, or error-free without human verification.
+
+## Standard Documentation Structure (Adaptable)
+As a baseline standard, each game chapter uses a **2-part unified structure (+ optional deep-dive appendix)**:
+1. **`TRANSLATION_GUIDE.md`** *(Required Standard)*: Unified story/theme overview, character voice & honorific matrix, locked glossary, and clean-room tricky-dialogue notes.
+2. **`TECHNICAL_GUIDE.md`** *(Required Standard)*: AGS version, `.tra`/container format, font/glyph setup, key-preservation rules, and UI/layout constraints.
+3. **`characters/`** *(Optional Appendix)*: Per-character deep-dive sheets for large multi-cast titles when a single table is not enough.
+
+> *Note: This structure is a recommended standard, not a rigid rule. Organizers and translators may adjust, split, or merge files according to each game's scale and workflow preference.*
+
+---
+
 ## Phase 0: Technical & Bytecode Reconnaissance (Read-Only)
 1. **Engine & Assets**: Identify the AGS version, `CLIB` container layout, text encoding (`UTF-8` vs. ANSI), font slot assignments (main dialogue vs. narrow tooltips/notebooks), and fullscreen room backgrounds (`room*.crm`) vs. inventory/GUI sprites.
 2. **Bytecode Safety Blacklist**: Inspect `SCOM` / scripts for hardcoded string comparisons (e.g., clue-combining keys, search keywords, surface/material tags, puzzle passwords, toggle labels). Lock those keys from naive translation or decouple display text from internal comparison keys.
