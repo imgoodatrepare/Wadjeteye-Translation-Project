@@ -33,6 +33,7 @@ As a baseline standard, each game chapter uses a **2-part unified structure (+ o
 ## Clean-Room & Non-Invasive Patch Boundary
 - **No Asset Redistribution**: Public guides must never redistribute full original scripts or copyrighted assets; include only clean-room summaries and small tricky-dialogue examples.
 - **Respect Runtime Integrity**: Never replace or bypass official runtime/DRM/Steam DLLs (such as `agssteam_unified.dll`). Prefer native, non-invasive localization mechanisms (`.tra` files, custom fonts, and clean resource overrides).
+- **Clean Delta Packaging & Secondary Plugins**: Never redistribute original `.exe`, `.spr`, or `.dta` files in release archives—apply local binary/CLIB deltas against the user's installed game files instead. If a custom runtime hook (such as commentary subtitles) is needed, register a **separate standalone plugin** in `game28.dta`'s plugin table rather than proxying or overwriting official DLLs.
 
 ## Local AI Routing & Token Efficiency (Hybrid Workflow)
 When combining a free local LLM (e.g., Ollama) with a frontier/paid model, route tasks by **error risk** rather than volume alone—avoiding the *"Frontier Review Trap"* where a paid model ends up re-reading and re-translating everything from scratch:
