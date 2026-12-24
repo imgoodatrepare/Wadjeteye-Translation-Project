@@ -12,7 +12,9 @@
 ## 1. 엔진 및 식별 주의사항
 - **엔진**: Adventure Game Studio (AGS) `3.6.1.35` (포맷 `3060114`), 32-bit x86 PC 빌드, 네이티브 해상도 **`320×240`**.
 - **`uniqueid` 중복 경고**: *Convergence*는 *Blackwell Unbound*와 `uniqueid`(`1178134605` / `0x463870CD`)가 동일합니다. 자동화 패치 스크립트는 반드시 `gamename`을 함께 검증해야 합니다.
-- **텍스트 인코딩 (`uformat`)**: `game28.dta`의 `OPT_GAMETEXTENCODING = 65001`(UTF-8)로 설정하고 `acsetup.cfg`에 `translation=korean`(또는 대상 `.tra`)을 지정하며, `korean.tra`와 `default.tra`를 동기화합니다.
+- **텍스트 인코딩 (`uformat` 및 `.trs` 헤더 필수 조건)**:
+  - `game28.dta`의 `OPT_GAMETEXTENCODING = 65001`(UTF-8)로 설정하고 `acsetup.cfg`에 `translation=korean`(또는 대상 `.tra`)을 지정하며, `korean.tra`와 `default.tra`를 동기화합니다.
+  - **중요 (`ext_sopts` 모지바케 함정)**: `options[49] = 65001`을 설정해도, AGS는 `.tra` 로드 시 내부 `ext_sopts` 블록의 `"encoding"` 키를 확인합니다. `.trs` 최상단에 `//#Encoding=UTF-8`과 `//#GameEncoding=UTF-8` 헤더가 빠져 있으면 엔진이 `set_uformat(U_ASCII)`로 리셋되어 UTF-8 한글이 CP1252 깨짐 문자(`ê·¸...`)로 출력됩니다. 반드시 두 헤더를 `.trs` 맨 위에 포함하세요.
 
 ---
 
@@ -23,6 +25,7 @@
 | `agsfnt3` | Oogle / Bmail 본문, `gNoteNew` 팝업 본문 | `Galmuri9.ttf` (`10px`, 일반 두께) |
 | `agsfnt6`–`10`, `12`–`14` | 수첩 단서 목록, 호버 툴팁, 지도, `gOptions`, Bmail 목록 | `Galmuri11-Bold.ttf` (`12px`) |
 
+- **순정 폰트 테이블 `size = 1` 찌그러짐 함정**: *Convergence*의 순정 `game28.dta` 폰트 테이블은 기존 WFN 비트맵 슬롯(`Font 0~4, 6~7, 9, 14`)의 `size`가 `1`로 되어 있습니다. 폰트 테이블의 `size`와 `linespacing`을 함께 수정하지 않고 TTF만 교체하면 1px 크기로 뭉개지므로, 반드시 `game28.dta`에서 대사 슬롯(`size=16, lspace=18`)과 UI 슬롯(`size=10~12, lspace=12~14`) 메트릭을 재지정해야 합니다.
 - **UI 박스 제약**:
   - `gNoteNew` (`newnote_text`): `(72, 6, 118, 70)`으로 확장하고 `"제목[[설명"` 결합 문구는 `10px` 기준 5~6줄 이내로 맞춥니다.
   - `gBmail_text` / `gBmail_text2`: `Font 3`(`10px`)으로 통일하고 각 메일 페이지를 3~4줄 이내로 다듬습니다.

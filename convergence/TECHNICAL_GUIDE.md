@@ -12,7 +12,9 @@
 ## 1. Engine & Identification Baseline
 - **Engine**: Adventure Game Studio (AGS) `3.6.1.35` (format `3060114`), 32-bit x86 PC build, native resolution **`320×240`**.
 - **Duplicate `uniqueid` Warning**: *Convergence* shares the exact same `uniqueid` (`1178134605` / `0x463870CD`) as *The Blackwell Unbound*. Automated tooling must always verify `gamename` alongside `uniqueid` before patching.
-- **Text Encoding (`uformat`)**: Set `OPT_GAMETEXTENCODING = 65001` (UTF-8) in `game28.dta` and `translation=korean` (or target `.tra`) in `acsetup.cfg`, keeping `korean.tra` and `default.tra` synchronized.
+- **Text Encoding (`uformat` & `.trs` Header Requirement)**:
+  - Set `OPT_GAMETEXTENCODING = 65001` (UTF-8) in `game28.dta` and `translation=korean` (or target `.tra`) in `acsetup.cfg`, keeping `korean.tra` and `default.tra` synchronized.
+  - **CRITICAL (`ext_sopts` Mojibake Trap)**: Even with `options[49] = 65001`, AGS checks the `"encoding"` key inside the compiled `.tra` `ext_sopts` block when loading translations. If the `.trs` header omits `//#Encoding=UTF-8` and `//#GameEncoding=UTF-8`, AGS falls back to `set_uformat(U_ASCII)` and renders UTF-8 bytes as CP1252 mojibake (`ê·¸...`). Always include both directives at the top of `.trs`.
 
 ---
 
@@ -23,6 +25,7 @@
 | `agsfnt3` | Oogle / Bmail body, `gNoteNew` popup body | `Galmuri9.ttf` (`10px`, Regular) |
 | `agsfnt6`–`10`, `12`–`14` | Notebook clue list, tooltips, map, `gOptions`, Bmail list | `Galmuri11-Bold.ttf` (`12px`) |
 
+- **Stock `size = 1` Font Table Trap**: In *Convergence*'s stock `game28.dta` font table, original WFN slots (`Font 0–4, 6–7, 9, 14`) have `size = 1`. Replacing them with TTFs without updating the font table causes AGS to rasterize glyphs at 1px scale (completely crushed). Explicitly set metrics in `game28.dta` (e.g., `size=16, lspace=18` for dialogue; `size=10–12, lspace=12–14` for UI/notebook).
 - **UI Box Constraints**:
   - `gNoteNew` (`newnote_text`): Expand to `(72, 6, 118, 70)` and keep combined `"Title[[Description"` strings concise (≤ 5–6 lines at `10px`).
   - `gBmail_text` / `gBmail_text2`: Use `Font 3` (`10px`) and keep each email page within 3–4 lines.

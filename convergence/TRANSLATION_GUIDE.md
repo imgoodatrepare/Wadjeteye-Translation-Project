@@ -48,11 +48,14 @@
 
 ## 4. Tricky Dialogues & High-Risk Pitfalls (Clean-Room Examples)
 
-1. **Context-Dependent Short Reply (`Nothing. Yet.`)**:
-   - In scenes inspecting something not yet visible/happening (`&18 Nothing. Yet.`), verify whether the speaker means *"I'm not doing anything yet"* vs. *"I don't see anything yet"* from the surrounding room context.
-2. **Name Spelling & Register Consistency (`Allen` / `Alli` / `Alley`)**:
-   - Lock the exact transliteration of **Allen Prentice / Allen Liken** and keep Joey's casual vs. Allen's polite/panicked register consistent across all branching lure paths (date, venture investor, Sandra disguise).
-3. **Combined `Title[[Description` & Search Keyword Sync**:
+1. **Context-Dependent Short Replies (`Nothing. Yet.` / `No. I'm not.`)**:
+   - In scenes inspecting something not yet visible (`&18 Nothing. Yet.`), verify whether the speaker means *"I'm not doing anything"* vs. *"I don't see anything yet"* from the room context.
+   - Elliptical negatives like `&183 No. I'm not.` (answering *"You're not really my wife, are you?"*) or `&136 No, I'm not.` can distort into *"I'm nothing"* or *"I don't do that"* if translated without the preceding question.
+2. **Name Spelling & Register Separation (`Allen` vs. 1920s–30s Cast)**:
+   - Lock **Allen Prentice / Allen Liken** spelling and keep Allen's polite speech separate from 1920s–30s characters (`Joe Gould`, `Frank Lyons`, `Bart`), who intentionally use older/period speech. Keep Joey's address toward Allen consistent (`자네` in Korean, not alternating between `당신`/`너`).
+3. **Sarcastic Praise (`The Park Gallery`)**:
+   - `&939 Man, she's clever. I bet she came up with that all by herself.` is Joey mocking Josie Park for naming the gallery after her own surname—avoid flat, literal praise.
+4. **Combined `Title[[Description` & Search Keyword Sync**:
    - Ensure every clue title, `New location:` popup, Bmail login credential, and Oogle search term uses identical localized spelling.
-4. **Voice Tag & `trac` Formatting Parity**:
+5. **Voice Tag & `trac` Formatting Parity**:
    - Preserve leading `&N ` tags, `[` / `[[` markers, and trailing whitespace—and never leave stray blank lines in `.trs`.
