@@ -17,13 +17,24 @@
 
 ---
 
-## 2. Font Slots & Tooltip Bounding Box
+## 2. Font Slots, Outline Loss & UI Bounding Boxes
 - **Recommended Font Slot Layout (`agsfnt0.ttf` – `agsfnt9.ttf`)**:
-  - `agsfnt0` – `agsfnt5`, `agsfnt9`: Main dialogue, narration, and menus (e.g., `DOSMyungjo.ttf`, `16px` with `1px` outline for readability against bright night-sky and neon backgrounds).
-  - `agsfnt6` – `agsfnt8`: Notebook clue list, clue descriptions, and narrow UI (e.g., `Galmuri11.ttf` Regular `11px` — avoid overly bold strokes that crush dense characters at `320×240`).
+  - `agsfnt0` – `agsfnt5`, `agsfnt9`: Main dialogue, narration, and menus (e.g., `DOSMyungjo.ttf`, `16px`).
+  - `agsfnt6` – `agsfnt8`: Notebook clue list, clue descriptions, and narrow UI (e.g., `Galmuri11.ttf` Regular `11px` — avoid `Galmuri11-Bold`, whose thicker strokes crush dense glyphs at `320×240`).
+- **Dialogue Outline Loss (`outline = -1` vs. `-10`)**:
+  - *Symptom*: White/yellow speech renders without a 1px black border and becomes unreadable over bright neon signs, windows, or night-sky stars.
+  - *Root Cause*: Original Unbound sets Font 1's outline to Font 2 (`outline = 2`) or `-10` (`FONT_OUTLINE_AUTO`). Overwriting font entries with `outline = -1` (`FONT_OUTLINE_NONE`) disables FreeType outline rendering completely.
+  - *Fix*: Set dialogue font slots (`Font 0`, `Font 1`) to **`outline = -10` (`FONT_OUTLINE_AUTO`)** in `game28.dta` so AGS draws an 8-directional 1px black outline automatically.
+- **1-bit Monochrome TTF Warning**:
+  - As in *Legacy*, avoid TTFs with embedded 1-bit monochrome bitmap strikes (`ft_pixel_mode_mono`) if anti-aliased rendering (`alfont_textout_aa`) is active, or the first glyph of a line can disappear.
 - **Tooltip GUI Expansion (`gTooltip`, GUI ID 4)**:
   - The original `gTooltip` (`95×10`) and its label (`93×10`) clip multi-byte descenders and bottom strokes.
   - Expand `gTooltip` to **`240×28`** (internal label **`236×26`** at `X=2, Y=1`) and clamp tooltip GUI X coordinates within `[0, 80]` on a `320px` screen so left/right edges never clip.
+- **Notebook Clue Description Box (`gNoteinfo` / `noteinfo_text`)**:
+  - The brown clue description box clips 3–4 line localized descriptions if left at original bounds.
+  - Expand `noteinfo_text` inside `gNoteinfo` (verified reference: **`x=8, y=6, w=153, h=50`**) and use `Galmuri11.ttf` Regular (`11px`, `linespacing=12`).
+- **Source Key Trap (`[`)**:
+  - Strings containing AGS line-break tokens inside names—such as `The promenade ghost was in a band called "The C[Sharps", managed by Jambalaya Records.`—must match the exact `[` key in `.tra`, or the clue description will remain in English.
 
 ---
 

@@ -17,13 +17,24 @@
 
 ---
 
-## 2. 폰트 슬롯 및 호버 툴팁 레이아웃
+## 2. 폰트 슬롯, 외곽선 소실 및 UI 박스 레이아웃
 - **권장 폰트 슬롯 배치 (`agsfnt0.ttf` – `agsfnt9.ttf`)**:
-  - `agsfnt0` – `agsfnt5`, `agsfnt9`: 메인 대사·독백·메뉴 (`DOSMyungjo.ttf`, `16px`, `1px` 외곽선 유지 — 밤하늘·네온 배경에서도 글자가 묻히지 않도록 외곽선 필수).
-  - `agsfnt6` – `agsfnt8`: 수첩 단서 목록·설명 (`Galmuri11.ttf` Regular `11px` — 굵은체 대신 레귤러를 써야 좁은 픽셀 공간에서 글자가 뭉개지지 않음).
+  - `agsfnt0` – `agsfnt5`, `agsfnt9`: 메인 대사·독백·메뉴 (`DOSMyungjo.ttf`, `16px`).
+  - `agsfnt6` – `agsfnt8`: 수첩 단서 목록·설명 (`Galmuri11.ttf` Regular `11px` — `Galmuri11-Bold`처럼 굵은체를 쓰면 좁은 픽셀 공간에서 글자가 뭉개집니다).
+- **대사 외곽선(Outline) 소실 버그 (`outline = -1` vs `-10`)**:
+  - *증상*: 밤하늘의 별, 네온사인, 창문 등 밝은 배경 위에서 흰색/노란색 대사 글자의 검은색 1px 테두리가 사라져 배경에 묻힙니다.
+  - *원인*: 순정 언바운드는 Font 1의 Outline 속성이 Font 2(`outline = 2`) 또는 `-10` (`FONT_OUTLINE_AUTO`)으로 지정되어 있는데, 폰트 테이블 수정 시 `outline = -1` (`FONT_OUTLINE_NONE`)로 덮어쓰면 외곽선 드로잉이 비활성화됩니다.
+  - *해결*: `game28.dta`의 대사 폰트 슬롯(`Font 0`, `Font 1`) `outline` 파라미터를 **`-10` (`FONT_OUTLINE_AUTO`)**으로 설정해 AGS가 8방향 1px 검은색 외곽선을 자동 렌더링하도록 해야 합니다.
+- **1비트 모노크롬 TTF 주의**:
+  - *Legacy*와 마찬가지로, 내부에 1비트 모노크롬 비트맵 스트라이크(`ft_pixel_mode_mono`)가 있는 TTF를 `alfont_textout_aa` 환경에서 사용하면 첫 글자가 공백으로 누락될 수 있으므로 8비트 그레이/아웃라인 TTF를 사용합니다.
 - **호버 툴팁 확장 (`gTooltip`, GUI ID 4)**:
   - 원본 `gTooltip`(`95×10`)과 내부 라벨(`93×10`)은 높이가 `10px`에 불과해 한글 받침이 잘립니다.
   - `gTooltip`을 **`240×28`**(내부 라벨 **`236×26`**, `X=2, Y=1`)로 확장하고, 화면 좌우 끝에서 잘리지 않도록 X 좌표를 `[0, 80]` 범위로 클램핑해야 합니다.
+- **수첩 단서 설명창 확장 (`gNoteinfo` / `noteinfo_text`)**:
+  - 갈색 단서 설명 박스의 `noteinfo_text` 라벨 크기를 그대로 두면 3~4줄 설명 문장이 우측/하단에서 잘립니다.
+  - `noteinfo_text` 영역을 **`x=8, y=6, w=153, h=50`** 수준으로 확장하고 `Galmuri11.ttf` Regular(`11px`, `linespacing=12`)을 적용하면 잘림 없이 수용됩니다.
+- **줄바꿈 토큰 키 함정 (`"The C[Sharps"`)**:
+  - `The promenade ghost was in a band called "The C[Sharps", managed by Jambalaya Records.`처럼 고유명사 중간에 `[` 줄바꿈 토큰이 들어간 문장은 `.tra` 키의 `[` 위치까지 정확히 일치시켜야 미번역으로 남지 않습니다.
 
 ---
 
