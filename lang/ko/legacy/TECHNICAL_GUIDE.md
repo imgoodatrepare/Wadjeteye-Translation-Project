@@ -26,7 +26,7 @@
 | 슬롯 | 용도 | 권장 폰트 성격 |
 | :--- | :--- | :--- |
 | `agsfnt0` – `agsfnt5`, `agsfnt7`, `agsfnt9` | 일반 대사, 독백, 시스템 메뉴 | 가독성 높은 레트로 명조/고딕 TTF (예: `DOSMyungjo.ttf`) |
-| `agsfnt6` | 수첩 단서 호버 툴팁 | 11pt 소형 도트/비트맵 TTF (예: `neodgm.ttf`) |
+| `agsfnt6` | 호버 툴팁 | 1px 얇은 획의 9px 소형 도트 TTF (예: `Galmuri9.ttf` — 10~11px에서 자음 뭉개짐 방지) |
 | `agsfnt8` | 수첩 단서 목록 | 11pt 소형 도트/비트맵 TTF (예: `neodgm.ttf`) |
 
 ### 2.2 1비트 모노크롬 TTF "첫 글자 누락(투명화)" 버그

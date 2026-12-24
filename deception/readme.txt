@@ -17,10 +17,11 @@
 
   1. 게임이 설치된 폴더(`Deception.exe`가 있는 경로)를 엽니다.
      (스팀: 라이브러리 우클릭 -> [관리] -> [로컬 파일 탐색])
-  2. 원본 백업을 권장합니다 (`Deception.exe` 등).
-  3. 본 압축 파일(`Blackwell_Deception_PC_Korean_Patch_v0.9.zip`)의 모든 파일
-     (`Deception.exe`, `game28.dta`, `korean.tra`, `default.tra`, `agsfnt*.ttf`, `acsetup.cfg`)을
-     게임 설치 폴더에 그대로 덮어씌웁니다.
+  2. 본 압축 파일(`Blackwell_Deception_PC_Korean_Patch_v0.9.zip`)의 모든 파일과 폴더를
+     게임 설치 폴더에 압축 해제합니다.
+  3. 폴더에 풀린 `Blackwell_Deception_Korean_Patcher.exe`를 실행하고
+     [패치 설치 / 업데이트]를 클릭합니다.
+     (원본 `Deception.exe`는 `.kr_bak`으로 자동 백업되며 언제든 복원 가능)
   4. `Deception.exe` (또는 스팀 [플레이])로 실행합니다.
 
 【 2. v0.9 주요 반영 내역 】

@@ -8,25 +8,17 @@
 
 【 1. 패치 적용 방법 】
 
-  ■ 스팀(Steam) 버전 적용법:
-    1. 스팀 라이브러리에서 'The Blackwell Convergence'를 마우스 우클릭합니다.
-    2. [관리] -> [로컬 파일 탐색]을 클릭하여 게임 설치 폴더를 엽니다.
-    3. 폴더 내에 기존 작업/테스트용 'game28.dta' 파일이 있다면 삭제하거나
-       다른 곳으로 이동합니다. (모든 데이터는 'Convergence.exe'에 내장되어 있습니다.)
-    4. 본 압축 파일(ZIP)의 모든 파일('Convergence.exe', '*.tra', '*.ttf',
-       'agsteam-unified.dll', 'commentary_subs.dat', 'acsetup.cfg' 등)을
-       게임 설치 폴더에 그대로 복사(덮어쓰기)합니다.
-    5. 스팀에서 [플레이] 버튼을 누르거나 'Convergence.exe'를 실행합니다.
-
-  ■ GOG 및 기타 독립 실행 버전 적용법:
-    1. 가장 간편하고 안전한 방법은 자동 설치기('Blackwell_Convergence_KR_Setup.exe')를
-       사용하는 것입니다. (Non-Steam 환경을 자동 감지해 호환 DLL을 설치합니다.)
-    2. 수동 ZIP으로 덮어쓰신 경우에는 압축 파일 내 'gog_patch\agsteam-unified_orig.dll'
-       파일을 게임 폴더의 'agsteam-unified_orig.dll'에 덮어써 주세요.
-       (스팀판용 'agsteam-unified_orig.dll'은 'steam_api.dll'을 필요로 하므로
-        GOG 폴더에서 실행 시 Achievements.asc 임포트 오류가 발생합니다.)
-    3. 'Convergence.exe'를 실행하여 게임을 즐기시면 됩니다.
-    * 참고: 기존 그래픽/창모드 설정이 변경된 경우 폴더 내 'winsetup.exe'를
+  ■ 스팀(Steam) / GOG / 독립 실행 버전 공통 적용법:
+    1. 게임이 설치된 폴더(`Convergence.exe` 위치)를 엽니다.
+       (스팀: 라이브러리 우클릭 -> [관리] -> [로컬 파일 탐색])
+    2. 본 압축 파일(ZIP)의 모든 파일과 폴더를 게임 설치 폴더에 압축 해제합니다.
+    3. 폴더에 풀린 `Blackwell_Convergence_Korean_Patcher.exe`를 실행하고
+       [패치 설치 / 업데이트]를 클릭합니다.
+       (원본 `Convergence.exe`는 `.bak`으로 자동 백업되며 언제든 복원 가능)
+       ※ 원클릭 설치기(`Blackwell_Convergence_KR_Setup.exe`)를 사용하시면
+          위 과정이 자동으로 진행됩니다.
+    4. `Convergence.exe`를 실행하여 게임을 즐기시면 됩니다.
+    * 참고: 기존 그래픽/창모드 설정이 변경된 경우 폴더 내 `winsetup.exe`를
       실행하여 해상도, 창모드, 그래픽 드라이버를 원하는 대로 다시 설정해 주세요.
 
 
@@ -34,7 +26,8 @@
 
   * 데이브 길버트 개발자 코멘터리 전 트랙(49트랙 / 418구간) 한국어 자막 지원:
     - 게임 내 코멘터리 모드를 켜면 음성 타이밍에 맞춰 실시간 한국어 자막이 출력됩니다.
-    - 'agsteam-unified.dll' 및 'commentary_subs.dat'로 구현되어 별도 설정 없이 작동합니다.
+    - 공식 `agsteam-unified.dll`을 전혀 수정하지 않고 독립 자막 플러그인(`kr_commentary.dll`) 및
+      `commentary_subs.dat`로 구현되어 Steam/GOG 환경 모두 별도 설정 없이 작동합니다.
 
   * 화면 영역별 맞춤 레트로 폰트 탑재 (agsfnt0.ttf ~ agsfnt14.ttf):
     - 메인 대사, 독백, 시스템 메뉴: 도스명조 (agsfnt0~2, 4, 5, 11)

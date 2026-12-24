@@ -44,19 +44,19 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 ## 1. 《블랙웰 레거시 (The Blackwell Legacy)》 한국어 패치 v1.2
 - **릴리즈 링크**: [legacy-v1.2](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/legacy-v1.2)
 - **배포 파일**:
-  - **권장 (원클릭 설치기)**: `Blackwell_Legacy_KR_Setup.exe` (약 23 MB)
-  - **수동 설치용**: `Blackwell_Legacy_PC_Korean_Patch.zip` (약 54 MB)
+  - **권장 (원클릭 설치기)**: `Blackwell_Legacy_KR_Setup.exe` (약 37 MB)
+  - **수동 설치용 (경량 델타 패처)**: `Blackwell_Legacy_PC_Korean_Patch.zip` (약 37 MB)
   - **Steam Deck용**: `Blackwell_Legacy_SteamDeck_KR_Patch.tar.gz` (약 36 MB)
 - **주요 특징**:
-  - 데이브 길버트 코멘터리 전 트랙(Classic & 5 Years Later, 94트랙 / 2,132큐) 실시간 한국어 자막
-  - 수첩·툴팁 전용 Neo둥근모 도트 폰트 및 대체 폰트 7종(`alternative_fonts`) 제공
+  - 데이브 길버트 코멘터리 전 트랙(Classic & 5 Years Later, 94트랙 / 2,132큐) 실시간 한국어 자막 (원본 `agsteam-unified.dll` 무수정, 독립 플러그인 `kr_commentary.dll`)
+  - 호버 툴팁 전용 `Galmuri9` + 수첩 목록 전용 `Neo둥근모` 도트 폰트 및 대체 폰트(`alternative_fonts`) 제공
   - 수첩 호버 툴팁 창 확장, 20번 편지 스프라이트 보정, 마우스 휠 스크롤 지원
 - **자세한 안내 및 FAQ**: [legacy/readme.txt](legacy/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Blackwell_Legacy_KR_Setup.exe`: `c5a7eb0d324fe70b84a265d058f2f980cf105a88f52b96b6e575ee2d67f07449`
-- `Blackwell_Legacy_PC_Korean_Patch.zip`: `064f727141252ab7c0acd1f180b4ff49451639986e75cb19eff1c88a3207d6c3`
-- `Blackwell_Legacy_SteamDeck_KR_Patch.tar.gz`: `037919a513ba2e2ec3c41568a3e67db014e0a70bf12168ca85aecc66ee6d8abd`
+- `Blackwell_Legacy_KR_Setup.exe`: `6efca73f9a284efe1b96d7de8be639b2c0bc2c66694859b247365c7269bc6c93`
+- `Blackwell_Legacy_PC_Korean_Patch.zip`: `b96ee99e459e05337a12e7da08bd213a5566f72aaaa0149fad5020ab4d03020b`
+- `Blackwell_Legacy_SteamDeck_KR_Patch.tar.gz`: `818e27f76ee6954c3ab999bd66019dcc59c058601cdf1d0dbac6dd606b73ae84`
 
 ---
 
@@ -81,8 +81,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 ## 3. 《블랙웰 컨버전스 (The Blackwell Convergence)》 한국어 패치 v1.0
 - **릴리즈 링크**: [convergence-v1.0](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/convergence-v1.0)
 - **배포 파일**:
-  - **권장 (원클릭 설치기)**: `Blackwell_Convergence_KR_Setup.exe` (약 3.6 MB)
-  - **수동 설치 / Steam Deck용**: `Blackwell_Convergence_PC_Korean_Patch.zip` (약 50 MB)
+  - **권장 (원클릭 설치기)**: `Blackwell_Convergence_KR_Setup.exe` (약 3.8 MB)
+  - **수동 설치 / 경량 패처용**: `Blackwell_Convergence_PC_Korean_Patch.zip` (약 3.8 MB)
 - **주요 특징**:
   - 본편 대사 · UI · 수첩 · 신문/부고장 · 지도 한국어화
   - Oogle 웹 검색 & Bmail 한글 키워드 입력 지원
@@ -92,8 +92,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [convergence/readme.txt](convergence/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Blackwell_Convergence_KR_Setup.exe`: `9161104ea963e44b2c068a6ed92e467b5c8dc59a4fec0b6f1bba24d15092f925`
-- `Blackwell_Convergence_PC_Korean_Patch.zip`: `5dffe50c5233eaaaf99581590faaf2629f49156cc390670fd077623ce2df8768`
+- `Blackwell_Convergence_KR_Setup.exe`: `a7415f4bbe51726644df56cdc2a586fff0cd246f5c54a5a9466a9310e457d292`
+- `Blackwell_Convergence_PC_Korean_Patch.zip`: `112a5f2cdc2b09e24631da1bf6d6910cea0053466e1d67af4a2fe1d8752c50f9`
 
 ---
 
@@ -102,7 +102,7 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 
 - **릴리즈 링크**: [deception-v0.9](https://github.com/imgoodatrepare/Wadjeteye-Translation-Project/releases/tag/deception-v0.9) *(Pre-release)*
 - **배포 파일**:
-  - **수동 설치용**: `Blackwell_Deception_PC_Korean_Patch_v0.9.zip` (약 59.9 MB)
+  - **수동 설치용 (경량 델타 패처)**: `Blackwell_Deception_PC_Korean_Patch_v0.9.zip` (약 20.2 MB)
 - **주요 특징**:
   - 본편 대사 · UI · 이메일 · 수첩 설명 · 개발자 코멘터리 한국어화 (7,496키 반영)
   - 방 핫스팟(145종) · 오브젝트(38종) · 인벤토리 · 캐릭터 호버 툴팁 추출 및 번역
@@ -112,7 +112,7 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 주의사항**: [deception/readme.txt](deception/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Blackwell_Deception_PC_Korean_Patch_v0.9.zip`: `aa576a7cbf0b7b32120624443a2a9f42df3f973e4ad15ee178267de2f90251b5`
+- `Blackwell_Deception_PC_Korean_Patch_v0.9.zip`: `0e3d37eb2d718294f53dd7b074d91b04bdd88016aa3826c24cfdb58ab4fd3732`
 
 ---
 

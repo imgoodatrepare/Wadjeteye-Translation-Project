@@ -8,21 +8,16 @@
 
 【 1. 패치 적용 방법 (초간단 1분 설치) 】
 
-  ■ 스팀(Steam) 버전 적용법:
-    1. 스팀 라이브러리에서 'The Blackwell Legacy'를 마우스 우클릭합니다.
-    2. [관리] -> [로컬 파일 탐색]을 클릭하여 게임 설치 폴더를 엽니다.
-    3. 본 압축 파일(ZIP)의 모든 파일과 폴더를 게임 설치 폴더에 그대로 복사(덮어쓰기)합니다.
-    4. 스팀에서 평소처럼 [플레이] 버튼을 누르거나 'Blackwell Legacy.exe'를 실행합니다.
-
-  ■ GOG 및 기타 독립 실행 버전 적용법:
-    1. 게임이 설치된 폴더를 엽니다.
-    2. 본 압축 파일(ZIP)의 모든 파일과 폴더를 해당 폴더에 덮어씌웁니다.
-    3. [중요] ZIP 안의 'gog_patch\agsteam-unified_orig.dll' 파일을 복사하여
-       게임 폴더의 'agsteam-unified_orig.dll'에 덮어쓰기(교체)합니다.
-       (스팀판 원본 DLL은 steam_api.dll에 의존하므로 GOG 폴더에서는 교체 필수)
-       ※ 원클릭 설치기('Blackwell_Legacy_KR_Setup.exe')를 사용하시면
-          GOG 환경을 자동 감지해 위 스텁 파일이 자동으로 배치됩니다.
-    4. 'Blackwell Legacy.exe'를 실행하여 게임을 즐기시면 됩니다.
+  ■ 스팀(Steam) / GOG / 독립 실행 버전 공통 적용법:
+    1. 게임이 설치된 폴더(`Blackwell Legacy.exe` 위치)를 엽니다.
+       (스팀: 라이브러리 우클릭 -> [관리] -> [로컬 파일 탐색])
+    2. 본 압축 파일(ZIP)의 모든 파일과 폴더를 게임 설치 폴더에 압축 해제합니다.
+    3. 폴더에 풀린 `Blackwell_Legacy_Korean_Patcher.exe`를 실행하고
+       [패치 설치 / 업데이트]를 클릭합니다.
+       (원본 `Blackwell Legacy.exe`는 `.kr_bak`으로 자동 백업되며 언제든 복원 가능)
+       ※ 원클릭 설치기(`Blackwell_Legacy_KR_Setup.exe`)를 사용하시면
+          위 과정이 자동으로 진행됩니다.
+    4. `Blackwell Legacy.exe`를 실행하여 게임을 즐기시면 됩니다.
 
 
 【 2. v1.2 최신 버전 주요 개선 및 변경 사항 】
@@ -31,12 +26,12 @@
      - 오리지널 코멘터리(Classic) 및 5주년 리마스터 코멘터리(5 Years Later)
        전체 94개 트랙에 대해 실시간 음성 싱크 한국어 자막을 인게임에서 지원합니다.
      - 코멘터리 재생 중 아무 키나 눌러 스킵하거나 일시정지할 때도 자막이 즉시 반응합니다.
-     - 'agsteam-unified.dll' 프록시 플러그인 및 'commentary_subs.dat' 데이터로 구현되어
-       기존 세이브 파일과 100% 호환됩니다.
+     - 공식 `agsteam-unified.dll`을 전혀 수정하지 않고 독립 플러그인(`kr_commentary.dll`) 및
+       `commentary_subs.dat` 데이터로 구현되어 Steam/GOG 및 기존 세이브 파일과 100% 호환됩니다.
 
-  1. 수첩(단서 목록) 및 호버 툴팁 전용 'Neo둥근모' 도트 폰트 적용
-     - 수첩 단서 목록(Font 8)과 단서 설명 툴팁(Font 6)에 시인성이 뛰어난
-       정통 한글 비트맵 글꼴 'Neo둥근모 (11pt)'를 적용했습니다.
+  1. 수첩(단서 목록) 및 호버 툴팁 전용 도트 폰트 최적화
+     - 호버 툴팁(Font 6)에 1px 획의 선명한 `Galmuri9.ttf`, 수첩 단서 목록(Font 8)에
+       정통 한글 비트맵 글꼴 `Neo둥근모 (11pt)`를 적용했습니다.
      - 이전 버전에서 발생하던 글자 가로 압축 및 줄 겹침 현상을 완벽히 해결하여
        레트로 어드벤처 게임 특유의 선명하고 깔끔한 비주얼을 제공합니다.
 
@@ -74,9 +69,9 @@
   * 글꼴 변경법:
     'alternative_fonts' 폴더 안의 원하는 글꼴 파일을 복사하여, 게임 폴더의 
     'agsfnt0.ttf' ~ 'agsfnt9.ttf' 중 바꾸고 싶은 슬롯 번호로 이름을 변경해 덮어쓰시면 됩니다.
-    - agsfnt0 ~ 5, 7, 9 : 일반 대사, 독백, 시스템 메뉴 글꼴
-    - agsfnt6           : 수첩 단서 호버 툴팁 글꼴
-    - agsfnt8           : 수첩 단서 목록 글꼴
+    - agsfnt0 ~ 5, 7, 9 : 일반 대사, 독백, 시스템 메뉴 글꼴 (DOSMyungjo)
+    - agsfnt6           : 호버 툴팁 글꼴 (Galmuri9)
+    - agsfnt8           : 수첩 단서 목록 글꼴 (neodgm)
 
 
 【 4. 자주 묻는 질문 (FAQ) & 문제 해결 】
@@ -92,7 +87,7 @@
   Q. 디렉터 코멘터리 모드는 어떻게 되나요?
   A. v1.2부터 데이브 길버트 디렉터의 오리지널 영문 음성 코멘터리 전 트랙(94개)에
      실시간 한국어 자막이 화면 하단에 자동 표시됩니다!
-     ('agsteam-unified.dll', 'agsteam-unified_orig.dll', 'commentary_subs.dat' 포함)
+     (독립 자막 플러그인 'kr_commentary.dll', 'commentary_subs.dat' 포함 — 원본 DLL 무수정)
 
 
 【 5. 라이선스 및 안내 】

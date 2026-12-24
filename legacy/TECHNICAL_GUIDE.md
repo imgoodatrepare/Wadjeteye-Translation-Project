@@ -26,7 +26,7 @@ At `320×240`, narrow UI elements cannot share the same font metrics as main dia
 | Slot(s) | UI Role | Recommended Type |
 | :--- | :--- | :--- |
 | `agsfnt0` – `agsfnt5`, `agsfnt7`, `agsfnt9` | Dialogue, narration, system menus | Clear retro serif/sans TTF (e.g., `DOSMyungjo.ttf`) |
-| `agsfnt6` | Notebook clue hover tooltips | Compact 11pt pixel/bitmap TTF (e.g., `neodgm.ttf`) |
+| `agsfnt6` | Hover tooltips | Thin 1px-stroke 9px pixel TTF (e.g., `Galmuri9.ttf` — avoids crushed strokes at 10–11px) |
 | `agsfnt8` | Notebook clue list | Compact 11pt pixel/bitmap TTF (e.g., `neodgm.ttf`) |
 
 ### 2.2 The 1-bit Monochrome TTF "Missing First Character" Bug
