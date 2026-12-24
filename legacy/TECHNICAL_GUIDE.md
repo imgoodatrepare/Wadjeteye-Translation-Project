@@ -66,12 +66,12 @@ A common localization trap in *The Blackwell Legacy* is mistaking full-screen ro
 
 ## 6. Clean Delta Packaging & Standalone Commentary Plugin
 
-To distribute patches without redistributing copyrighted game executables (`.exe`), full sprite archives (`acsprset.spr`), or replacing official Steam/GOG runtime DLLs (`agsteam-unified.dll`), use a **local delta-patching + secondary AGS plugin** architecture:
+To distribute patches without redistributing copyrighted game executables (`.exe`), full sprite archives (`acsprset.spr`), or replacing official Steam/GOG runtime DLLs (`agsteam-unified.dll`), use a **local delta-patching + secondary AGS plugin** architecture (replacing `<lang>` with your target language code, e.g., `kr`, `ja`, `zh`):
 
 1. **Zero Redistribution of Original Binaries**:
    - Do **not** ship `Blackwell Legacy.exe`, `acsprset.spr`, or `agsteam-unified*.dll` in release archives.
-   - Instead, ship compact binary/asset deltas (`pe_kr.delta`, `acsprset_kr.delta`, `room*_kr_bg.lzw`, `game28_kr.dta`) and a lightweight local patcher that reads the user's installed `Blackwell Legacy.exe`, backs it up as `.kr_bak`, and rebuilds the embedded `CLIB v30` archive (`CLIB\x01\x02\x03\x04SIGE`) atomically on disk.
-2. **Standalone Commentary Plugin (`kr_commentary.dll`) Alongside Untouched `agsteam-unified.dll`**:
+   - Instead, ship compact binary/asset deltas (`pe_<lang>.delta`, `acsprset_<lang>.delta`, `room*_<lang>_bg.lzw`, `game28_<lang>.dta`) and a lightweight local patcher that reads the user's installed `Blackwell Legacy.exe`, backs it up as `.<lang>_bak`, and rebuilds the embedded `CLIB v30` archive (`CLIB\x01\x02\x03\x04SIGE`) atomically on disk.
+2. **Standalone Commentary Plugin (`<lang>_commentary.dll`) Alongside Untouched `agsteam-unified.dll`**:
    - Never proxy or overwrite `agsteam-unified.dll`. Leave the official Steam/GOG DLL 100% untouched.
-   - In `game28.dta`'s plugin table (format version `1`, located immediately before `"agsteam-unified.dll\0"`), increment the plugin count from `1` to `2` and append `"kr_commentary.dll\0"` + `uint32(0)` (empty plugin data).
-   - AGS loads both plugins sequentially on startup: `agsteam-unified.dll` handles Steam/GOG integration normally, while `kr_commentary.dll` runs independently to render `commentary_subs.dat` subtitles without interfering with the official DLL.
+   - In `game28.dta`'s plugin table (format version `1`, located immediately before `"agsteam-unified.dll\0"`), increment the plugin count from `1` to `2` and append `"<lang>_commentary.dll\0"` (e.g., `kr_commentary.dll`) + `uint32(0)` (empty plugin data).
+   - AGS loads both plugins sequentially on startup: `agsteam-unified.dll` handles Steam/GOG integration normally, while `<lang>_commentary.dll` runs independently to render `commentary_subs.dat` subtitles without interfering with the official DLL.

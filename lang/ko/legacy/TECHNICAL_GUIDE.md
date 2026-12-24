@@ -66,12 +66,12 @@
 
 ## 6. 클린 델타 패키징 및 독립 코멘터리 플러그인 구조
 
-저작권이 있는 원본 실행 파일(`.exe`), 전체 스프라이트 아카이브(`acsprset.spr`), 또는 공식 Steam/GOG 런타임 DLL(`agsteam-unified.dll`)을 재배포·변조하지 않고 패치를 배포하려면 **로컬 델타 패치 + 2번째 독립 AGS 플러그인** 구조를 사용합니다:
+저작권이 있는 원본 실행 파일(`.exe`), 전체 스프라이트 아카이브(`acsprset.spr`), 또는 공식 Steam/GOG 런타임 DLL(`agsteam-unified.dll`)을 재배포·변조하지 않고 패치를 배포하려면 **로컬 델타 패치 + 2번째 독립 AGS 플러그인** 구조를 사용합니다 (`<lang>` 자리에는 각 언어 약칭 예: `kr`, `ja`, `zh` 등을 사용):
 
 1. **원본 바이너리 재배포 제로화**:
    - 배포 아카이브에 `Blackwell Legacy.exe`, `acsprset.spr`, `agsteam-unified*.dll`을 포함하지 않습니다.
-   - 대신 경량 델타(`pe_kr.delta`, `acsprset_kr.delta`, `room*_kr_bg.lzw`, `game28_kr.dta`)와 소형 로컬 패처를 담아, 사용자 PC의 정품 `Blackwell Legacy.exe`를 `.kr_bak`으로 백업한 뒤 내장 `CLIB v30` (`CLIB\x01\x02\x03\x04SIGE`)을 로컬에서 직접 재조립합니다.
-2. **원본 `agsteam-unified.dll` 무수정 + 독립 플러그인(`kr_commentary.dll`) 병행 로드**:
+   - 대신 경량 델타(`pe_<lang>.delta`, `acsprset_<lang>.delta`, `room*_<lang>_bg.lzw`, `game28_<lang>.dta`)와 소형 로컬 패처를 담아, 사용자 PC의 정품 `Blackwell Legacy.exe`를 `.<lang>_bak`으로 백업한 뒤 내장 `CLIB v30` (`CLIB\x01\x02\x03\x04SIGE`)을 로컬에서 직접 재조립합니다.
+2. **원본 `agsteam-unified.dll` 무수정 + 독립 플러그인(`<lang>_commentary.dll`) 병행 로드**:
    - `agsteam-unified.dll`을 프록시로 교체하거나 덮어쓰지 않고, Steam/GOG 순정 DLL을 100% 그대로 유지합니다.
-   - `game28.dta` 내부의 플러그인 테이블(`"agsteam-unified.dll\0"` 직전의 플러그인 개수 `uint32`)을 `1` → `2`로 늘리고 `"kr_commentary.dll\0"` + `uint32(0)`(플러그인 데이터 0바이트)를 추가 등록합니다.
-   - 게임 실행 시 AGS 엔진이 두 플러그인을 순서대로 로드하므로, `agsteam-unified.dll`은 원래의 Steam/GOG 기능을 그대로 수행하고 `kr_commentary.dll`만 독립적으로 `commentary_subs.dat` 자막을 출력합니다.
+   - `game28.dta` 내부의 플러그인 테이블(`"agsteam-unified.dll\0"` 직전의 플러그인 개수 `uint32`)을 `1` → `2`로 늘리고 `"<lang>_commentary.dll\0"`(예: `kr_commentary.dll`) + `uint32(0)`(플러그인 데이터 0바이트)를 추가 등록합니다.
+   - 게임 실행 시 AGS 엔진이 두 플러그인을 순서대로 로드하므로, `agsteam-unified.dll`은 원래의 Steam/GOG 기능을 그대로 수행하고 `<lang>_commentary.dll`만 독립적으로 `commentary_subs.dat` 자막을 출력합니다.
