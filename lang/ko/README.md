@@ -146,8 +146,8 @@
 - **자세한 안내 및 FAQ**: [unavowed/readme.txt](../../unavowed/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Unavowed_KR_Setup.exe`: `edf63497b3d11642bc25765987b2a1f3faded4ca6ce89413e1be737e78b9d38c`
-- `Unavowed_PC_Korean_Patch.zip`: `df05c21159425f858e88ad7f22d1b7a5b45c8e826ca4dd9e4712ecfcd78d060c`
+- `Unavowed_KR_Setup.exe`: `1352cdcc13fdb84b7d69e38d09a23a8c1a35c34fdf882ea6544406c0c0461644`
+- `Unavowed_PC_Korean_Patch.zip`: `60a6d1aac1f0e45f90eaa8a90257bf0ed354bbaa345c0daffa6cf5c51ff79eab`
 
 ---
 
