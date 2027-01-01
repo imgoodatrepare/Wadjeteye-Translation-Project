@@ -128,8 +128,8 @@
 - **자세한 안내 및 FAQ**: [technobabylon/readme.txt](../../technobabylon/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Technobabylon_KR_Setup.exe`: `8ab5c2a534089958c38c114f74b7fe002e0e13e8b14457104e391e4d9c5865cc`
-- `Technobabylon_PC_Korean_Patch.zip`: `33e5a5e2202de665763e7a509e15b7992eecd6da071559e5bba7f10e1f1c7d95`
+- `Technobabylon_KR_Setup.exe`: `04c7bf3430686149d29bb677068d1953ab956cebd3a657134bfb92c5ad2dff63`
+- `Technobabylon_PC_Korean_Patch.zip`: `8cb2949be872d5de5674fa1e8e4eadf62dd3104a760320fc5bc4467abcf93256`
 
 ---
 
