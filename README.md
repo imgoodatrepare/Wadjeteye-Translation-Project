@@ -132,8 +132,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [technobabylon/readme.txt](technobabylon/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Technobabylon_KR_Setup.exe`: `04c7bf3430686149d29bb677068d1953ab956cebd3a657134bfb92c5ad2dff63`
-- `Technobabylon_PC_Korean_Patch.zip`: `8cb2949be872d5de5674fa1e8e4eadf62dd3104a760320fc5bc4467abcf93256`
+- `Technobabylon_KR_Setup.exe`: `68246416872edebb4131e8bcdf981519b6d90b40bdbbc73345a8d2ef4363d041`
+- `Technobabylon_PC_Korean_Patch.zip`: `0131e04aea4b50e31b1c977c843a1ab31ac7f7ae8e5f31f1d5eb23081262cedc`
 
 ---
 
