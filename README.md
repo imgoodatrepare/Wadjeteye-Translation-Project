@@ -150,8 +150,8 @@ Wadjet Eye Games 어드벤처 게임들의 비상업적 한국어 패치 배포 
 - **자세한 안내 및 FAQ**: [unavowed/readme.txt](unavowed/readme.txt)
 
 #### 파일 무결성 (SHA-256)
-- `Unavowed_KR_Setup.exe`: `10f4526a4b7f8cf0e729c3c282bda345d276d46b0bdc60793a6054d24f279e28`
-- `Unavowed_PC_Korean_Patch.zip`: `6c55109e27e219f68b5e8a36a486aa48ce78e4627d5076b40e1caea43f20431c`
+- `Unavowed_KR_Setup.exe`: `df31d00e828fea657eb4c23b064de95393c3974f5c71ca614568f283102b8fcb`
+- `Unavowed_PC_Korean_Patch.zip`: `ce8eb54cf46d39e9c33368340dfcd72b0942a87a74a1ee36258459509e7fa1c7`
 
 ---
 
